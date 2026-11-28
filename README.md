@@ -1,4 +1,4 @@
-Isi folder
+ISI FOLDER
 app.py               aplikasi Streamlit
 latih_model.ipynb    notebook untuk melatih dan menguji model
 requirements.txt     paket yang dibutuhkan aplikasi
@@ -7,8 +7,7 @@ model/evaluasi/      hasil evaluasi: metrik, confusion matrix, kurva training, c
 dataset_uji/demo/    10 foto contoh untuk mencoba aplikasi
 .streamlit/          pengaturan tampilan Streamlit
 
-Menjalankan aplikasi
-
+MENJALANKAN APLIKASI
 Butuh Python 3.10 ke atas. Dari folder ini:
 python -m venv .venv
 .venv\Scripts\activate
@@ -21,8 +20,8 @@ Kalau PowerShell menolak menjalankan `activate`, langsung pakai:
 .venv\Scripts\streamlit run app.py
 
 
-Melatih ulang model
-serta GPU. Paket tambahan untuk training:
+MELATIH ULANG MODEL
+Paket tambahan untuk training:
 
 ```
 pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
