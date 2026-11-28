@@ -1,0 +1,21 @@
+{
+ "detector": {
+  "file_onnx": "yolo26n_mushroom.onnx",
+  "input_size": 640,
+  "conf_threshold": 0.25
+ },
+ "classifier": {
+  "file_onnx": "classifier_effv2s.onnx",
+  "input_size": 288
+ },
+ "crop": {
+  "margin": 0.1
+ },
+ "decision": {
+  "tau_species": 0.67,
+  "tau_tox": 0.2,
+  "high_risk_genera": [
+   "Amanita"
+  ]
+ }
+}

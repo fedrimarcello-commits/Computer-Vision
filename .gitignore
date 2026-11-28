@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+_cache/
+_uji_cepat/
+yolo26n.pt
+
+dataset_latih/
+dataset_uji/*
+!dataset_uji/demo/
+
+model/*.pt

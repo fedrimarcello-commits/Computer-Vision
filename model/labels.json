@@ -1,0 +1,383 @@
+{
+ "version": "2026.11.19",
+ "species": [
+  {
+   "index": 0,
+   "name": "Agaricus augustus",
+   "edible": true,
+   "genus_high_risk": false
+  },
+  {
+   "index": 1,
+   "name": "Agaricus xanthodermus",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 2,
+   "name": "Amanita calyptroderma",
+   "edible": true,
+   "genus_high_risk": true
+  },
+  {
+   "index": 3,
+   "name": "Amanita muscaria",
+   "edible": false,
+   "genus_high_risk": true
+  },
+  {
+   "index": 4,
+   "name": "Amanita phalloides",
+   "edible": false,
+   "genus_high_risk": true
+  },
+  {
+   "index": 5,
+   "name": "Amanita velosa",
+   "edible": true,
+   "genus_high_risk": true
+  },
+  {
+   "index": 6,
+   "name": "Artomyces pyxidatus",
+   "edible": true,
+   "genus_high_risk": false
+  },
+  {
+   "index": 7,
+   "name": "Boletus pallidus",
+   "edible": true,
+   "genus_high_risk": false
+  },
+  {
+   "index": 8,
+   "name": "Boletus rex-veris",
+   "edible": true,
+   "genus_high_risk": false
+  },
+  {
+   "index": 9,
+   "name": "Cantharellus californicus",
+   "edible": true,
+   "genus_high_risk": false
+  },
+  {
+   "index": 10,
+   "name": "Cantharellus cinnabarinus",
+   "edible": true,
+   "genus_high_risk": false
+  },
+  {
+   "index": 11,
+   "name": "Cerioporus squamosus",
+   "edible": true,
+   "genus_high_risk": false
+  },
+  {
+   "index": 12,
+   "name": "Chlorophyllum molybdites",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 13,
+   "name": "Clitocybe nuda",
+   "edible": true,
+   "genus_high_risk": false
+  },
+  {
+   "index": 14,
+   "name": "Coprinellus micaceus",
+   "edible": true,
+   "genus_high_risk": false
+  },
+  {
+   "index": 15,
+   "name": "Coprinus comatus",
+   "edible": true,
+   "genus_high_risk": false
+  },
+  {
+   "index": 16,
+   "name": "Crucibulum laeve",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 17,
+   "name": "Cryptoporus volvatus",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 18,
+   "name": "Daedaleopsis confragosa",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 19,
+   "name": "Flammulina velutipes",
+   "edible": true,
+   "genus_high_risk": false
+  },
+  {
+   "index": 20,
+   "name": "Fomitopsis mounceae",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 21,
+   "name": "Galerina marginata",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 22,
+   "name": "Ganoderma applanatum",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 23,
+   "name": "Ganoderma curtisii",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 24,
+   "name": "Ganoderma oregonense",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 25,
+   "name": "Ganoderma tsugae",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 26,
+   "name": "Gloeophyllum sepiarium",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 27,
+   "name": "Grifola frondosa",
+   "edible": true,
+   "genus_high_risk": false
+  },
+  {
+   "index": 28,
+   "name": "Gymnopilus luteofolius",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 29,
+   "name": "Hericium coralloides",
+   "edible": true,
+   "genus_high_risk": false
+  },
+  {
+   "index": 30,
+   "name": "Hericium erinaceus",
+   "edible": true,
+   "genus_high_risk": false
+  },
+  {
+   "index": 31,
+   "name": "Hypholoma fasciculare",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 32,
+   "name": "Lycoperdon perlatum",
+   "edible": true,
+   "genus_high_risk": false
+  },
+  {
+   "index": 33,
+   "name": "Lycoperdon pyriforme",
+   "edible": true,
+   "genus_high_risk": false
+  },
+  {
+   "index": 34,
+   "name": "Omphalotus illudens",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 35,
+   "name": "Omphalotus olivascens",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 36,
+   "name": "Panaeolus papilionaceus",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 37,
+   "name": "Panellus stipticus",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 38,
+   "name": "Phaeolus schweinitzii",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 39,
+   "name": "Phlebia tremellosa",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 40,
+   "name": "Phyllotopsis nidulans",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 41,
+   "name": "Pleurotus ostreatus",
+   "edible": true,
+   "genus_high_risk": false
+  },
+  {
+   "index": 42,
+   "name": "Pleurotus pulmonarius",
+   "edible": true,
+   "genus_high_risk": false
+  },
+  {
+   "index": 43,
+   "name": "Pseudohydnum gelatinosum",
+   "edible": true,
+   "genus_high_risk": false
+  },
+  {
+   "index": 44,
+   "name": "Psilocybe azurescens",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 45,
+   "name": "Psilocybe caerulescens",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 46,
+   "name": "Psilocybe cubensis",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 47,
+   "name": "Psilocybe cyanescens",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 48,
+   "name": "Psilocybe ovoideocystidiata",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 49,
+   "name": "Psilocybe pelliculosa",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 50,
+   "name": "Schizophyllum commune",
+   "edible": true,
+   "genus_high_risk": false
+  },
+  {
+   "index": 51,
+   "name": "Stereum hirsutum",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 52,
+   "name": "Stereum ostrea",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 53,
+   "name": "Suillus americanus",
+   "edible": true,
+   "genus_high_risk": false
+  },
+  {
+   "index": 54,
+   "name": "Suillus luteus",
+   "edible": true,
+   "genus_high_risk": false
+  },
+  {
+   "index": 55,
+   "name": "Suillus spraguei",
+   "edible": true,
+   "genus_high_risk": false
+  },
+  {
+   "index": 56,
+   "name": "Trametes betulina",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 57,
+   "name": "Trametes gibbosa",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 58,
+   "name": "Trametes versicolor",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 59,
+   "name": "Trichaptum biforme",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 60,
+   "name": "Tricholoma murrillianum",
+   "edible": true,
+   "genus_high_risk": false
+  },
+  {
+   "index": 61,
+   "name": "Tylopilus felleus",
+   "edible": false,
+   "genus_high_risk": false
+  },
+  {
+   "index": 62,
+   "name": "Tylopilus rubrobrunneus",
+   "edible": false,
+   "genus_high_risk": false
+  }
+ ]
+}

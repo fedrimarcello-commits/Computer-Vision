@@ -1,0 +1,6 @@
+# paket untuk app.py; paket training ada di sel pertama latih_model.ipynb
+streamlit>=1.40
+onnxruntime>=1.18
+numpy>=1.26
+pillow>=10.3
+pandas>=2.2

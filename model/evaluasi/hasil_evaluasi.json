@@ -1,0 +1,50 @@
+{
+  "hasil": {
+    "jumlah_foto_test": 2639,
+    "accuracy": 0.861311102690413,
+    "top5_accuracy": 0.9598332701780977,
+    "macro_F1": 0.8577914501605427,
+    "weighted_F1": 0.8601444847280083,
+    "mAP50": 0.6415915950062472,
+    "mAP50_95": 0.4811200294798688,
+    "yolo_precision": 0.6755764504448372,
+    "yolo_recall": 0.5563639233720677,
+    "UPR": 0.003450655624568668,
+    "recall_poisonous": 0.9965493443754313,
+    "precision_poisonous": 0.7969094922737306,
+    "recall_edible": 0.6907563025210084,
+    "precision_edible": 0.9939540507859734,
+    "akurasi_status": 0.8586585827965139,
+    "OOD_UPR": 0.036619718309859155,
+    "OOD_UPR_val": 0.04937982681956471,
+    "tau_species": 0.67,
+    "tau_tox": 0.2
+  },
+  "yolo": {
+    "val": {
+      "precision": 0.680750614441046,
+      "recall": 0.6482337867372013,
+      "mAP50": 0.7112525584385007,
+      "mAP50_95": 0.5489600711531566
+    },
+    "test": {
+      "precision": 0.6755764504448372,
+      "recall": 0.5563639233720677,
+      "mAP50": 0.6415915950062472,
+      "mAP50_95": 0.4811200294798688
+    }
+  },
+  "status_confusion_test": {
+    "baris=asli [edible, non_edible]": [
+      [
+        822,
+        368
+      ],
+      [
+        5,
+        1444
+      ]
+    ]
+  },
+  "catatan": "accuracy/F1 = tebakan spesies (63 kelas) di data test; UPR/recall = status Edible setelah aturan keamanan"
+}
